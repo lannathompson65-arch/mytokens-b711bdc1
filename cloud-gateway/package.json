@@ -15,11 +15,11 @@
     "test:workers": "vitest run --config vitest.config.ts"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.16.7",
+    "@cloudflare/vitest-pool-workers": "^0.16.15",
     "@cloudflare/workers-types": "^4.20260519.1",
     "typescript": "^5.9.3",
     "vitest": "^4.1.6",
-    "wrangler": "^4.93.0"
+    "wrangler": "^4.100.0"
   },
   "dependencies": {
     "viem": "^2.50.3"
